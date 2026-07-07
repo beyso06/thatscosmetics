@@ -189,9 +189,9 @@ export default function Leistungen() {
               <section
                 key={category}
                 id={toCategoryId(category)}
-                className="scroll-mt-28"
+                className="scroll-mt-0"
               >
-                <h2 className="mb-5 text-xl font-semibold tracking-tight text-stone-900 sm:text-2xl">
+                <h2 className="mb-5 text-center text-xl font-semibold tracking-tight text-[#EFE3D3] sm:text-2xl">
                   {category}
                 </h2>
 
